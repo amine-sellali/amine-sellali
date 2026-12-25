@@ -36,7 +36,7 @@ Built with Swift, SwiftUI and UserNotifications. App Store release in preparatio
 
 ## 🧑‍💻 Quick bio
 
-- 📍 Based in Strasbourg, France
+- 📍 Based in Lille, France
 - 🎓 Engineering degree from Polytech Lille, Master 2 in management from IAE Lille
 - 🛰️ Started in embedded systems, with an aerospace internship in Munich
 - 🗣️ French (native), English (C2), Spanish (B2)
