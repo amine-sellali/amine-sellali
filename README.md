@@ -1,22 +1,19 @@
-<a href="https://aminesellali.com"><img src="assets/banner.png" alt="Amine Sellali. I build iPhone apps with Swift and SwiftUI." width="100%"></a>
+<a href="https://aminesellali.com"><img src="assets/banner.png" alt="Amine Sellali, développeur d'applications iOS. Swift et SwiftUI." width="100%"></a>
 
-## 👋 Hi, I'm Amine
+## 👋 Bonjour, moi c'est Amine
 
-**I'm an engineer and full stack developer moving into iOS.** By day I build web apps with Python and Django at Amaris Consulting. My own project is Anniva, an iPhone app.
+**Je suis développeur d'applications iOS.** Je conçois et développe des applications iPhone natives avec Swift et SwiftUI, de l'interface jusqu'au serveur.
 
-Find out more about me here: [aminesellali.com](https://aminesellali.com)
+Mon site : [aminesellali.com](https://aminesellali.com)
 
-## 🎈 Anniva
+## 📱 Ce que je fais
 
-An iPhone app that makes sure you never forget a loved one's birthday.
+- **Applications iPhone** natives, en Swift et SwiftUI
+- **Interfaces** claires et fluides, pensées pour iOS
+- **Fonctionnalités connectées** : notifications, synchronisation en temps réel
+- **API et back-end** pour faire tourner l'application, en Python et Django
 
-- Birthdays sorted from nearest to furthest, with a countdown
-- A reminder up to two weeks ahead, then a notification that morning
-- No account, no ads: your data stays on your iPhone
-
-Built with Swift, SwiftUI and UserNotifications. App Store release in preparation.
-
-## 🛠️ Tech
+## 🛠️ Technologies
 
 **iOS**
 
@@ -25,7 +22,7 @@ Built with Swift, SwiftUI and UserNotifications. App Store release in preparatio
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
-**Web and backend**
+**Back-end et web**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -34,15 +31,18 @@ Built with Swift, SwiftUI and UserNotifications. App Store release in preparatio
 ![.NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## 🧑‍💻 Quick bio
+## 🚀 Projets
 
-- 📍 Based in Lille, France
-- 🎓 Engineering degree from Polytech Lille, Master 2 in management from IAE Lille
-- 🛰️ Started in embedded systems, with an aerospace internship in Munich
-- 🗣️ French (native), English (C2), Spanish (B2)
-- 🥋 Judo black belt
-- 🌍 Open to iOS opportunities in France and abroad
+- **Anniva** : des rappels pour les anniversaires de ses proches. Bientôt sur l'App Store.
+- **[Portfolio](https://github.com/amine-sellali/portfolio)** : mon site, en React et Vite.
 
-## 📬 Say hello
+## 🧑‍💻 En bref
 
-[LinkedIn](https://www.linkedin.com/in/amine-sellali-56b528224/) · [Email](mailto:aminesellali@outlook.com) · [LeetCode](https://leetcode.com/u/amine_sellali/)
+- 📍 Basé à Lille
+- 🎓 Ingénieur diplômé de Polytech Lille, Master 2 en management à l'IAE Lille
+- 🗣️ Français, anglais (C2), espagnol (B2)
+- 🥋 Ceinture noire de judo
+
+## 📬 Une idée d'application ?
+
+Parlons-en : [e-mail](mailto:aminesellali@outlook.com) · [LinkedIn](https://www.linkedin.com/in/amine-sellali-56b528224/)
